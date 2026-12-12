@@ -61,3 +61,4 @@ Completed (2025)
 * Improve prediction accuracy with larger datasets
 * Add real-time visualization dashboard
 * Integrate mobile notification system
+* Real time monitoring will be observed
