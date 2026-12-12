@@ -39,9 +39,10 @@ This system can be further extended for real-world deployment by integrating liv
 3. Machine learning model processes the data
 4. System predicts flood conditions and generates alerts
 
-## Contributor and Collaborator
+## Collaborators and Contributors
 
-[@sk-srini14](https://github.com/sk-srini14)
+- [@sk-srini14](https://github.com/sk-srini14)
+- [@sanjays7r7](https://github.com/sanjays7r7)
 
 ## Project Contributions
 
