@@ -1,4 +1,5 @@
-# Flood Prediction and Alert System
+# Flood Prediction and Alert System using LSTM 
+
 
 ## Description
 
