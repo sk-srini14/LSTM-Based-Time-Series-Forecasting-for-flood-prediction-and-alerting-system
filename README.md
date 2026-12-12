@@ -49,6 +49,7 @@ This system can be further extended for real-world deployment by integrating liv
 * Built machine learning model for flood prediction
 * Designed data collection and processing pipeline
 * Implemented alert generation mechanism
+* Collected sensor data 
 
 
 
