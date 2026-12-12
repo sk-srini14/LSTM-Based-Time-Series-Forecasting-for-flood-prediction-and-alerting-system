@@ -39,7 +39,11 @@ This system can be further extended for real-world deployment by integrating liv
 3. Machine learning model processes the data
 4. System predicts flood conditions and generates alerts
 
-## My Contribution
+## Contributor and Collaborator
+
+[@sk-srini14](https://github.com/sk-srini14)
+
+## Project Contributions
 
 * Built machine learning model for flood prediction
 * Designed data collection and processing pipeline
